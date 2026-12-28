@@ -1,0 +1,18 @@
+{
+  "name": "Weather",
+  "short_name": "Phuy",
+  "description": "Ứng dụng xem dự báo thời tiết",
+  "start_url": "/weather/",
+  "scope": "/weather/",
+  "display": "standalone",
+  "background_color": "#0b63ce",
+  "theme_color": "#0b63ce",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
